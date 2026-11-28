@@ -13,10 +13,19 @@
             #endregion
 
             #region Q02
-            //Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile?
-            //Why ?
+            ////Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile?
+            ////Why ?
+            //Book b1 = new Book();
+            //Console.WriteLine(b1.copiesInStock);//yes it is complies because a internal member is accessible throw the same assemply(the same project)
+
+            #endregion
+
+            #region Q03
+            //Add a public string Title; field to Book. Set it and print it from Main.
             Book b1 = new Book();
-            Console.WriteLine(b1.copiesInStock);//yes it is complies because a internal member is accessible throw the same assemply(the same project)
+            b1.Title = "title1";
+            Console.WriteLine(b1.Title);
+
 
             #endregion
         }
@@ -24,6 +33,7 @@
         {
             private string password = "secret";
             internal int copiesInStock = 5;
+            public string Title;
 
         }
     }
