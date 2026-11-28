@@ -54,10 +54,19 @@ namespace C50_GSatTue_Basics05
             #endregion
 
             #region Q06 
-            //Given int genreNumber = 1;, cast it into a Genre value and print the result.
-            int genreNumber = 1;
-            Genre g2 = (Genre)genreNumber;
-            Console.WriteLine(g2);
+            ////Given int genreNumber = 1;, cast it into a Genre value and print the result.
+            //int genreNumber = 1;
+            //Genre g2 = (Genre)genreNumber;
+            //Console.WriteLine(g2);
+
+            #endregion
+
+            #region Q07
+            //Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.
+
+            Genre genre = Genre.Fiction;
+            string stringGenre =genre.ToString();
+            Console.WriteLine(stringGenre);
 
             #endregion
         }
@@ -65,7 +74,7 @@ namespace C50_GSatTue_Basics05
         {
             private string password = "secret";
             internal int copiesInStock = 5;
-            public string Title;
+            public string? Title;
             public Genre g1 { get; set; }
 
         }
