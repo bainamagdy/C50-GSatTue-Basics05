@@ -42,14 +42,22 @@ namespace C50_GSatTue_Basics05
 
 
             #region Q05
-            //Using the Genre enum above, print the underlying int value of
-            //Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int.
-            int value1 = (int)Genre.Fiction;
-            Console.WriteLine(value1);
-            int value2 = (int)Genre.NonFiction;
-            Console.WriteLine(value2);
-            int value3 = (int)Genre.Science;
-            Console.WriteLine(value3);
+            ////Using the Genre enum above, print the underlying int value of
+            ////Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int.
+            //int value1 = (int)Genre.Fiction;
+            //Console.WriteLine(value1);
+            //int value2 = (int)Genre.NonFiction;
+            //Console.WriteLine(value2);
+            //int value3 = (int)Genre.Science;
+            //Console.WriteLine(value3);
+
+            #endregion
+
+            #region Q06 
+            //Given int genreNumber = 1;, cast it into a Genre value and print the result.
+            int genreNumber = 1;
+            Genre g2 = (Genre)genreNumber;
+            Console.WriteLine(g2);
 
             #endregion
         }
