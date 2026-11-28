@@ -1,4 +1,6 @@
-﻿namespace C50_GSatTue_Basics05
+﻿using System.Drawing;
+
+namespace C50_GSatTue_Basics05
 {
     internal class Program
     {
@@ -21,12 +23,21 @@
             #endregion
 
             #region Q03
-            //Add a public string Title; field to Book. Set it and print it from Main.
+            ////Add a public string Title; field to Book. Set it and print it from Main.
+            //Book b1 = new Book();
+            //b1.Title = "title1";
+            //Console.WriteLine(b1.Title);
+
+
+            #endregion
+
+
+            #region Q04
+            //Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,
+            //assign it Genre.Science, and print it.
             Book b1 = new Book();
-            b1.Title = "title1";
-            Console.WriteLine(b1.Title);
-
-
+            b1.g1 = Genre.Fiction;
+            Console.WriteLine(b1.g1);
             #endregion
         }
         class Book
@@ -34,7 +45,14 @@
             private string password = "secret";
             internal int copiesInStock = 5;
             public string Title;
+            public Genre g1 { get; set; }
 
+        }
+        enum Genre
+        {
+            Fiction,
+            NonFiction, 
+            Science
         }
     }
 }
