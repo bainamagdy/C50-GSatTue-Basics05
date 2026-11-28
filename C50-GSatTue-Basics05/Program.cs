@@ -37,7 +37,7 @@ namespace C50_GSatTue_Basics05
             ////Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,
             ////assign it Genre.Science, and print it.
             //Book b1 = new Book();
-            //b1.g1 = Genre.Fiction;
+            //b1.g1 = Genre.Science;
             //Console.WriteLine(b1.g1);
             #endregion
 
@@ -59,48 +59,44 @@ namespace C50_GSatTue_Basics05
             //int genreNumber = 1;
             //Genre g2 = (Genre)genreNumber;
             //Console.WriteLine(g2);
+            //another solution with isDefined
+            //int genreNumber = 1;
+            //if (Enum.IsDefined(typeof(Genre), genreNumber))
+            //{
+            //    Genre g2 = (Genre)genreNumber;
+            //    Console.WriteLine(g2);
+            //}
+
 
             #endregion
 
-            #region Q07
-            ////Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.
+                #region Q07
+                ////Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.
 
-            //Genre genre = Genre.Fiction;
-            //string stringGenre =genre.ToString();
-            //Console.WriteLine(stringGenre);
+                //Genre genre = Genre.Fiction;
+                //string stringGenre =genre.ToString();
+                //Console.WriteLine(stringGenre);
 
-            #endregion
+                #endregion
 
-            #region Q08
-            // //Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and
-            // //print the result.
-            //string  genreText = "Science";
-            // Genre genre = Enum.Parse<Genre>(genreText);
-            // Console.WriteLine(genre);
-            #endregion
+                #region Q08
+                // //Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and
+                // //print the result.
+                //string  genreText = "Science";
+                // Genre genre = Enum.Parse<Genre>(genreText);
+                // Console.WriteLine(genre);
+                #endregion
 
-            #region Q09
-            //Given string genreText = "Mystery"; (not a valid Genre value), use Enum.TryParse() to
-            //attempt the conversion.Print "Unknown genre" if it fails
-            string genreText = "Mystery";
+                #region Q09
+                //Given string genreText = "Mystery"; (not a valid Genre value), use Enum.TryParse() to
+                //attempt the conversion.Print "Unknown genre" if it fails
+                string genreText = "Mystery";
             bool isValid = Enum.TryParse<Genre>(genreText, out Genre genre2);
             if (!isValid) Console.WriteLine("Unknown genre");
 
             #endregion
         }
-        class Book
-        {
-            private string password = "secret";
-            internal int copiesInStock = 5;
-            public string? Title;
-            public Genre g1 { get; set; }
-
-        }
-        enum Genre
-        {
-            Fiction,
-            NonFiction, 
-            Science
-        }
+     
+      
     }
 }
